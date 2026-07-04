@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Proyectos</title>
+    
+    <link rel="stylesheet" href="css/brite.css">
+    
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h2 class="mb-0">Formulario de Registro - Proyecto</h2>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">Representa un proyecto personal asignado a un usuario (Relación 1:N).</p>
+                
+                <form id="formProyecto" novalidate>
+                    
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="selectUsuario" class="form-label font-weight-bold">Usuario Responsable (1:N):</label>
+                            <select id="selectUsuario" class="form-select">
+                                <option value="">Cargando usuarios...</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputNombre" class="form-label">Nombre del Proyecto:</label>
+                            <input type="text" id="inputNombre" class="form-control" placeholder="Ej: Sistema de Inventario">
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-12">
+                            <label for="inputDescripcion" class="form-label">Descripción:</label>
+                            <textarea id="inputDescripcion" class="form-control" rows="2" placeholder="Breve descripción del proyecto..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="inputFechaInicio" class="form-label">Fecha de Inicio:</label>
+                            <input type="date" id="inputFechaInicio" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputFechaFin" class="form-label">Fecha de Fin (Opcional):</label>
+                            <input type="date" id="inputFechaFin" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="selectEstado" class="form-label">Estado:</label>
+                            <select id="selectEstado" class="form-select">
+                                <option value="Pendiente" selected>Pendiente</option>
+                                <option value="En Progreso">En Progreso</option>
+                                <option value="Completado">Completado</option>
+                                <option value="Cancelado">Cancelado</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="selectPrioridad" class="form-label">Prioridad:</label>
+                            <select id="selectPrioridad" class="form-select">
+                                <option value="Baja">Baja</option>
+                                <option value="Media" selected>Media</option>
+                                <option value="Alta">Alta</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row mb-4">
+                        <div class="col-md-4">
+                            <label for="inputPresupuesto" class="form-label">Presupuesto ($):</label>
+                            <input type="number" id="inputPresupuesto" class="form-control" min="0" value="0">
+                        </div>
+                        <div class="col-md-4">
+                            <label for="inputCategoria" class="form-label">Categoría:</label>
+                            <input type="text" id="inputCategoria" class="form-control" placeholder="Ej: Desarrollo Web">
+                        </div>
+                        <div class="col-md-4">
+                            <label for="inputAvance" class="form-label">Porcentaje de Avance (%):</label>
+                            <input type="number" id="inputAvance" class="form-control" min="0" max="100" value="0">
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2 mt-4">
+                        <a href="datos.html" class="btn" style="background-color: #ffffff; color: #000000; border: 2px solid #000000; font-weight: bold; padding: 8px 20px;">
+                            Cancelar
+                        </a>
+    
+                        <button type="button" id="btnEnviar" class="btn" style="background-color: #9fe642; color: #000000; border: 2px solid #000000; font-weight: bold; padding: 8px 20px;">
+                              Enviar
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/formulario.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Proyectos</title>
+    <link rel="stylesheet" href="css/brite.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #9fe642; padding: 15px 30px; margin-bottom: 30px;">
+        <div class="container-fluid">
+            <div class="navbar-nav d-flex flex-row gap-4">
+                <a class="nav-link text-white font-weight-bold active" href="datos.html" style="font-size: 1.1rem;">Datos</a>
+                <a class="nav-link text-white font-weight-bold" href="formulario.html" style="font-size: 1.1rem;">Formulario Registro</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid px-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h3 class="card-title text-dark mb-4">Data Proyectos Registrados</h3>
+                
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped align-middle" id="tablaProyectos" style="border-top: 2px solid #dee2e6;">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Usuario Responsable</th>
+                                <th>Nombre Proyecto</th>
+                                <th>Descripción</th>
+                                <th>Fecha Inicio</th>
+                                <th>Fecha Término</th>
+                                <th>Estado</th>
+                                <th>Presupuesto</th>
+                                <th>Prioridad</th>
+                                <th>Categoría</th>
+                                <th>% Avance</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbodyProyectos">
+                            <tr>
+                                <td colspan="10" class="text-center text-muted py-4">
+                                    Cargando registros desde MongoDB...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/datos.js"></script>
+</body>
+</html>

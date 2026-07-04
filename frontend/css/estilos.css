@@ -1,0 +1,10 @@
+/* Agrega o edita esto al final de tu estilos.css si necesitas ajustar el grosor */
+.correcto {
+    border: 2px solid #28a745 !important;
+    background-color: #f8fff9 !important;
+}
+
+.alerta {
+    border: 2px solid #dc3545 !important;
+    background-color: #fff8f8 !important;
+}
